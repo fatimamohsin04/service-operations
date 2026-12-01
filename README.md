@@ -2,7 +2,7 @@
 
 How much does a resolved-only SLA report hide overdue open work?
 
-The ticket generator uses seed 46. It creates fictional requests with urgent and standard targets of 24 and 48 elapsed hours. These are scenario rules, not a company policy. The observation cutoff is 31 March 2026 at 23:59:59.
+The ticket generator uses seed 46. It creates fictional requests with urgent and standard targets of 24 and 48 elapsed hours. These are scenario rules. The observation cutoff is 31 March 2026 at 23:59:59.
 
 A request enters the SLA denominator only when its deadline has passed by the cutoff. An unresolved overdue request is a breach. A request resolved exactly at its deadline is on time. Resolutions after the cutoff are treated as unresolved at that snapshot. The separate resolved-only rate is shown to demonstrate its selection bias.
 
@@ -34,4 +34,4 @@ Open `http://localhost:8000/outputs/dashboard.html`. The chart is included, so t
 - `explore.py`: pandas cross-check and matplotlib chart.
 - `test_analysis.py`: small examples for the important boundary cases.
 - `data/DICTIONARY.md`: fields and definitions.
-- `reports/findings.md`: results and interpretation limits.
+- `reports/findings.md`: results and interpretation.
